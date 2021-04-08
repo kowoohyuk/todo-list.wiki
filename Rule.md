@@ -129,3 +129,18 @@ ___
 
 ___
 
+## Work Rule
+
+Work Rule
+
+1. main에서 develop 브랜치를 생성
+2. develop에서 feature 브랜치를 만들고, 각자 분담하여 기능 개발
+3. 기능 개발 중 하루 1커밋 이상
+4. 기능 개발이 완료되면 feature에서 develop으로 PR 후 이슈에 등록
+5. merge 후 완료된 feature 삭제, 진행 중인 feature는 develop에서 pull 진행
+6. 일주일에 1~3회 develop을 upstream json-team으로 PR
+7. upstream에 merge 대기 중에는 문서 정리 진행
+8. PR이 완료된 후 main으로 rebase 후 develop에 반영
+9. 진행 중인 feature는 develop에서 pull 진행
+10. 작업 재개
+
