@@ -1,5 +1,3 @@
-# Rule
-
 ## Commit Rule
 
 ### **Feat**
