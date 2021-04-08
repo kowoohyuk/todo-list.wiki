@@ -131,8 +131,6 @@ ___
 
 ## Work Rule
 
-Work Rule
-
 1. main에서 develop 브랜치를 생성
 2. develop에서 feature 브랜치를 만들고, 각자 분담하여 기능 개발
 3. 기능 개발 중 하루 1커밋 이상
