@@ -52,3 +52,10 @@ ___
 
 ## 7. etc - 기타 사항
 
+---
+
+## 8. fe, be - 프론트엔드, 백엔드 작업
+
+   > 작성 예시  
+   > 제목 : TodoList UI 
+   > 내용 : TodoList render
